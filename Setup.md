@@ -5,3 +5,7 @@
     * -e dev
     * -r _[app files path]_
     * -c _[configuration file path]_
+3. Copy data loader configuration files into _[app files path]/dev/configs_
+4. Setup Alpaca dev account
+    1. Create an account [here](https://app.alpaca.markets/signup)
+    2. Copy and paste API key and secret key into _[app files path]/dev/configs/algo_trading_platform_configs.json_
