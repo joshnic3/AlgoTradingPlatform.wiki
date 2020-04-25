@@ -1,1 +1,1 @@
-[Diagram](https://dbdiagram.io/d/5ea46bf539d18f5553fe338f)
+Database schema is detailed in this [Diagram](https://dbdiagram.io/d/5ea46bf539d18f5553fe338f).
