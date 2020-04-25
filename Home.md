@@ -1,6 +1,6 @@
 ## Useful Links
-Kanban Board: [Trello](https://trello.com/b/lTtLN1Sj)
-Database schema: [DBDiagram.io](https://dbdiagram.io/d/5ea46bf539d18f5553fe338f)
+* Kanban Board: [Trello](https://trello.com/b/lTtLN1Sj)
+* Database schema: [DBDiagram.io](https://dbdiagram.io/d/5ea46bf539d18f5553fe338f)
 
 ## Setup Development Environment
 1. Clone and pull latest versions of the repo.
