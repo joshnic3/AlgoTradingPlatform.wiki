@@ -13,3 +13,10 @@
 4. Setup Alpaca dev account
     1. Create an account [here](https://app.alpaca.markets/signup)
     2. Copy and paste API key and secret key into _[app files path]/dev/configs/algo_trading_platform_configs.json_
+
+## Branches
+Master: master
+Production: production
+Staging: staging
+Current development branch: _release version_._sub-release version_._sprint number_
+Feature branch: _release version_._sub-release version_._sprint number_-_feature name_
