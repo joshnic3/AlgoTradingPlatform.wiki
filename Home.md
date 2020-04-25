@@ -1,2 +1,15 @@
-Welcome to the AlgoTradingPlatform wiki!
+## Useful Links
 [Trello](https://trello.com/b/lTtLN1Sj)
+
+
+## Setup Development Environment
+1. Clone and pull latest versions of the repo.
+2. Use pip3 to install requests and sqlite3
+2. Run _onboarding_tool.py_ with the following arguments:
+    * -e dev
+    * -r _[app files path]_
+    * -c _[configuration file path]_
+3. Copy data loader configuration files into _[app files path]/dev/configs_
+4. Setup Alpaca dev account
+    1. Create an account [here](https://app.alpaca.markets/signup)
+    2. Copy and paste API key and secret key into _[app files path]/dev/configs/algo_trading_platform_configs.json_
