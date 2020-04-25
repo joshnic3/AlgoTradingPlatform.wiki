@@ -19,4 +19,6 @@
 * Production: production (rebased from Master)
 * Staging: staging (rebased from Master)
 * Current development branch: _release version_._sub-release version_._sprint number_
+    e.g. 0.1.3
 * Feature branch: _release version_._sub-release version_._sprint number_-_feature name_
+    e.g. 0.1.3-web_service_update_risk_profile
