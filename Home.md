@@ -15,8 +15,8 @@
     2. Copy and paste API key and secret key into _[app files path]/dev/configs/algo_trading_platform_configs.json_
 
 ## Branches
-Master: master
-Production: production
-Staging: staging
-Current development branch: _release version_._sub-release version_._sprint number_
-Feature branch: _release version_._sub-release version_._sprint number_-_feature name_
+* Master: master
+* Production: production (rebased from Master)
+* Staging: staging (rebased from Master)
+* Current development branch: _release version_._sub-release version_._sprint number_
+* Feature branch: _release version_._sub-release version_._sprint number_-_feature name_
