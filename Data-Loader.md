@@ -3,13 +3,12 @@
 `python3 <repo>/data_loader.py <parameters>`
 
 ### Staging Test Run Command
-`python3 $ATP/data_loader.py -e staging -r $DRIVE -x $DRIVE/strategies/data_requirements.xml -g DEMO_DATA_SET -j test_run`
+`python3 $ATP/data_loader.py -e staging -r $DRIVE -x $DRIVE/strategies/data_requirements.xml -j test_run`
 
 ### Parameters
 * `--environment`
 * `--root_path`
 * `--xml_file`
-* `--groups` Comma separated list of data groups to load
 * `--job_name` (_optional_) Used only for scheduled runs.
 * `--debug` (_optional_) Toggles several debugging tools.
 
