@@ -17,7 +17,7 @@
 3. Set up environment variables:
     * $ATP = _repo path_
     * $DRIVE = _drive path_
-2. Run _onboarding_tool.py_ [On-boarding Tool](https://app.alpaca.markets/signup)
+2. Run the [on boarding tool](https://app.alpaca.markets/signup)
 3. Copy data loader configuration files into _$DRIVE/dev/configs_
 4. Setup Alpaca dev account
     1. Create an account [here](https://app.alpaca.markets/signup)
