@@ -1,4 +1,6 @@
 ## Manual Run
+`python3 <repo>/data_loader.py <parameters>`
+
 ### Parameters
 * `--environment`
 * `--root_path`
