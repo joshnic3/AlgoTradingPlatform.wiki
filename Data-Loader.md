@@ -1,5 +1,11 @@
 ## Manual Run
-
+### Parameters
+* `--environment`
+* `--root_path`
+* `--xml_file`
+* `--groups` Comma separated list of data groups to load
+* `--job_name` (_optional_) Used only for scheduled runs.
+* `--debug` (_optional_) Toggles several debugging tools.
 
 ## Required Data XML File
 `<required_data>`  
