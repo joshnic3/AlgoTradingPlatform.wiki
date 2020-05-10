@@ -3,7 +3,7 @@
 `python3 <repo>/data_loader.py <parameters>`
 
 ### Staging Command
-`python3 <repo>/data_loader.py <parameters>`
+`python3 /home/robot/projects/AlgoTradingPlatform/data_loader.py -e staging -r /home/robot/drive -x /home/robot/drive/strategies/data_requirements.xml` -g DEMO_DATA_SETDEdd
 
 ### Parameters
 * `--environment`
@@ -15,7 +15,7 @@
 
 ## Required Data XML File
 `<required_data>`  
-    `<group name="demo_data_set" count="6" interval="10" tolerance="2">`  
+    `<group name="DEMO_DATA_SET" count="6" interval="10" tolerance="2">`  
         `<ticker symbol="JPM"/>`  
     `</group>`   
 `</required_data>`
