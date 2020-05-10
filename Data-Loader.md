@@ -3,7 +3,7 @@
 `python3 <repo>/data_loader.py <parameters>`
 
 ### Staging Command
-`python3 /home/robot/projects/AlgoTradingPlatform/data_loader.py -e staging -r /home/robot/drive -x /home/robot/drive/strategies/data_requirements.xml` -g DEMO_DATA_SETDEdd
+`python3 /home/robot/projects/AlgoTradingPlatform/data_loader.py -e staging -r /home/robot/drive -x /home/robot/drive/strategies/data_requirements.xml` -g DEMO_DATA_SET
 
 ### Parameters
 * `--environment`
