@@ -13,7 +13,7 @@
 * `--debug` (_optional_) Toggles several debugging tools.
 
 ## Required Data
-Data requirements are read from the supplied XML file.
+Data requirements are read from the supplied XML file.  
 `<data>`  
     `<twap name="DEMO_TWAPS" count="6" interval="10" tolerance="2">`  
         `<ticker symbol="JPM"/>`  
