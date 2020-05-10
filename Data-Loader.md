@@ -12,9 +12,12 @@
 * `--job_name` (_optional_) Used only for scheduled runs.
 * `--debug` (_optional_) Toggles several debugging tools.
 
-## Required Data XML File
-`<required_data>`  
-    `<group name="DEMO_DATA_SET" count="6" interval="10" tolerance="2">`  
+## Required Data
+Data requirements are read from the supplied XML file.
+`<data>`  
+    `<twap name="DEMO_TWAPS" count="6" interval="10" tolerance="2">`  
         `<ticker symbol="JPM"/>`  
-    `</group>`   
-`</required_data>`
+        `<ticker symbol="NMR"/>`  
+        `<ticker symbol="MS"/>`  
+    `</twap>`   
+`</data>`
