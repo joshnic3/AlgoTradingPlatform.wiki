@@ -1,4 +1,8 @@
 ## Manual Run
+### Command Template
+`python3 <repo>/data_loader.py <parameters>`
+
+### Staging Command
 `python3 <repo>/data_loader.py <parameters>`
 
 ### Parameters
