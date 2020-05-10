@@ -3,7 +3,7 @@
 `python3 <repo>/data_loader.py <parameters>`
 
 ### Staging Test Run Command
-`python3 $ATP/data_loader.py -e staging -r $DRIVE -x $DRIVE/strategies/data_requirements.xml -j test_run`
+`python3 $ATP/data_loader.py -e staging -r $DRIVE -x $DRIVE/strategies/demo.xml -j test_run`
 
 ### Parameters
 * `--environment`
