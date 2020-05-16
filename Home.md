@@ -19,7 +19,7 @@
     ii. Add the following rows:   
         - $ATP = _repo path_  
         - $DRIVE = _drive path_  
-2. Run the [on boarding tool](https://github.com/joshnic3/AlgoTradingPlatform/wiki/On-boarding-Tool)
+2. Run the [on boarding tool](https://github.com/joshnic3/AlgoTradingPlatform/wiki/On-boarding-Tool#staging-test-run-command)
 3. Copy data loader configuration files into _$DRIVE/dev/configs_
 4. Setup Alpaca dev account
     1. Create an account [here](https://app.alpaca.markets/signup)
