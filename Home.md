@@ -15,7 +15,7 @@
 1. Clone and pull latest versions of the repo.
 2. Use pip3 to install requests and sqlite3
 3. Set up environment variables:   
-    i. `sudo nano /etc/profile` 
+    i. `sudo nano /etc/profile`    
     ii. Add the following rows:   
         * $ATP = _repo path_  
         * $DRIVE = _drive path_  
