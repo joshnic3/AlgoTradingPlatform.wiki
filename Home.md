@@ -23,4 +23,4 @@
 3. Copy data loader configuration files into _$DRIVE/dev/configs_
 4. Setup Alpaca dev account
     1. Create an account [here](https://app.alpaca.markets/signup)
-    2. Copy and paste API key and secret key into _$DRIVE/dev/configs/algo_trading_platform_configs.json_
+    2. Copy and paste API key and secret key into `$DRIVE/dev/configs/algo_trading_platform_configs.json`
