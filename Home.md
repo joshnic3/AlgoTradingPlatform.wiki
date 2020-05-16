@@ -17,8 +17,8 @@
 3. Set up environment variables:   
     i. `sudo nano /etc/profile`    
     ii. Add the following rows:   
-        * $ATP = _repo path_  
-        * $DRIVE = _drive path_  
+        - $ATP = _repo path_  
+        - $DRIVE = _drive path_  
 2. Run the [on boarding tool](https://app.alpaca.markets/signup)
 3. Copy data loader configuration files into _$DRIVE/dev/configs_
 4. Setup Alpaca dev account
