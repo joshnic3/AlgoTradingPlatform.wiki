@@ -4,7 +4,7 @@
 
 ### Staging Run
 In the shell:   
-`ps -fA | grep python`.   
+`ps -fA | grep python`    
 `kill -9 <web service pid>`
 
 then run the web service:     
