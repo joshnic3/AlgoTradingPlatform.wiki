@@ -1,9 +1,9 @@
 ## Manual Run
 ### Command Template
-`python3 <repo>/data_loader.py <parameters>`
+`python3 <repo>/tick_capture.py <parameters>`
 
 ### Staging Test Run Command
-`python3 $ATP/data_loader.py -e staging -r $DRIVE -x $DRIVE/staging/strategies/demo.xml -j test_run`
+`python3 $ATP/tick_capture.py -r $DRIVE -e staging -x $DRIVE/staging/strategies/demo.xml`
 
 ### Parameters
 * `--environment`
@@ -15,9 +15,8 @@
 ## Required Data
 Data requirements are read from the supplied XML file.  
 `<data>`  
-    `<twap name="DEMO_TWAPS" count="6" interval="10" tolerance="2">`  
+    `<set>`  
         `<ticker symbol="JPM"/>`  
-        `<ticker symbol="NMR"/>`  
-        `<ticker symbol="MS"/>`  
-    `</twap>`   
+        `<ticker symbol="MS" stale_scope="2"/>`  
+    `</set>`   
 `</data>`
