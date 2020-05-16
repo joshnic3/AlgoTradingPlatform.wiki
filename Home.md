@@ -15,8 +15,10 @@
 1. Clone and pull latest versions of the repo.
 2. Use pip3 to install requests and sqlite3
 3. Set up environment variables:
-    * $ATP = _repo path_
-    * $DRIVE = _drive path_
+    i. `sudo nano /etc/profile`
+    ii. Add the following rows:
+        * $ATP = _repo path_
+        * $DRIVE = _drive path_
 2. Run the [on boarding tool](https://app.alpaca.markets/signup)
 3. Copy data loader configuration files into _$DRIVE/dev/configs_
 4. Setup Alpaca dev account
