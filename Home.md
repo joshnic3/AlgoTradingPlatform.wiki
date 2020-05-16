@@ -15,10 +15,10 @@
 1. Clone and pull latest versions of the repo.
 2. Use pip3 to install requests and sqlite3
 3. Set up environment variables:   
-    i. `sudo nano /etc/profile`    
+    i. `sudo nano /etc/profile`   
     ii. Add the following rows:   
-        - $ATP = _repo path_  
-        - $DRIVE = _drive path_  
+        - `ATP=<repo path>`  
+        - `DRIVE=<drive path>`  
 2. Run the [on boarding tool](https://github.com/joshnic3/AlgoTradingPlatform/wiki/On-boarding-Tool#staging-test-run-command)
 3. Copy data loader configuration files into _$DRIVE/dev/configs_
 4. Setup Alpaca dev account
