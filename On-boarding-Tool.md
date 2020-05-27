@@ -3,7 +3,7 @@
 `python3 <repo>/onboarding_tool.py <parameters>`
 
 ### Staging Test Run Command
-`python3 $ATP/onboarding_tool.py -r $DRIVE -e staging -x <setup path>/demo.xml -f init_env,onboard_strat`
+`python3 $ATP/onboarding_tool.py -r $DRIVE -e staging -x <setup path>/demo.xml -f environment,strategy`
 
 ### Parameters
 * `--environment`
